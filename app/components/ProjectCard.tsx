@@ -5,7 +5,7 @@ import { Reveal } from "./Reveal";
 import { Spot } from "./Spot";
 import type { Project } from "../data";
 
-// Use the bundled illustrations directly; optional JPGs are not included in this repo.
+// The bundled project artwork is stored as SVG files in public/projects.
 const EXTS = ["svg"];
 
 export function ProjectCard({ p, i }: { p: Project; i: number }) {
@@ -17,7 +17,7 @@ export function ProjectCard({ p, i }: { p: Project; i: number }) {
   }, [k]);
   return (
     <Reveal d={(i % 3) * 0.08}>
-      <a href={p.href ?? "#projects"} data-cursor="view" className="group block h-full">
+      <a href={p.href ?? "#projects"} data-cursor="view" target={p.href ? "_blank" : undefined} rel="noopener noreferrer" className="group block h-full">
         <Spot cls="h-full !p-3 transition-transform duration-500 group-hover:-translate-y-2">
           <motion.div initial={{ clipPath: "inset(0 0 100% 0)" }} whileInView={{ clipPath: "inset(0 0 0% 0)" }} viewport={{ once: true }} transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
             className="relative aspect-[16/10] overflow-hidden rounded-2xl" style={{ background: `linear-gradient(135deg,hsl(${p.h} 45% 38%),hsl(${p.h + 25} 50% 16%))` }}>

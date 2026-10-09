@@ -2,20 +2,22 @@ export type Project = { s: string; n: string; t: string; d: string; h: number; h
 
 export const L = { gh: "https://github.com/HamzaShoukat877", li: "https://www.linkedin.com/in/hamza-shoukat-2a676b238/", mail: "mailto:hamzashoukat129@gmail.com" };
 
-export const STACK = ["React", "Next.js", "TypeScript", "Ruby on Rails", "Node.js", "Express", "PostgreSQL", "MongoDB", "Redux Toolkit", "Tailwind CSS", "SCSS", "Ant Design", "NestJS (learning)"];
+export const STACK = ["React.js", "Next.js", "TypeScript", "JavaScript", "Redux Toolkit", "Node.js", "Express.js", "Ruby on Rails", "REST APIs", "PostgreSQL", "MongoDB", "HTML5", "CSS3", "SCSS", "Tailwind CSS", "Bootstrap", "Ant Design", "jQuery", "WordPress", "PHP", "NestJS (learning)"];
 
 export const GROUPS: [string, string[]][] = [
-  ["Front end", ["React", "Next.js", "TypeScript", "JavaScript", "Redux Toolkit"]],
-  ["Back end", ["Ruby on Rails", "Node.js", "Express", "REST APIs", "Role-based access"]],
-  ["Data", ["PostgreSQL", "MongoDB"]],
-  ["Interface", ["Tailwind CSS", "SCSS", "Bootstrap", "Ant Design"]],
+  ["Front end", ["React.js", "Next.js", "TypeScript", "JavaScript", "Redux Toolkit", "jQuery"]],
+  ["Back end", ["Node.js", "Express.js", "Ruby on Rails", "RESTful APIs", "Role-based access control"]],
+  ["Databases", ["PostgreSQL", "MongoDB"]],
+  ["UI and styling", ["HTML5", "CSS3", "SCSS", "Tailwind CSS", "Bootstrap", "Ant Design"]],
+  ["CMS and plugins", ["WordPress", "PHP", "Plugin development"]],
+  ["Engineering", ["Full-stack development", "Responsive web development", "Performance optimization", "Cross-browser compatibility", "Code reviews and mentoring"]],
 ];
 
 export const WORK = [
-  "Lead UI development across several client projects and keep front-end quality consistent.",
+  "Led UI development across several client projects and kept front-end quality consistent.",
   "Cut page load times by 35% through front-end optimization and workflow improvements.",
-  "Build REST APIs in Rails and Node.js backed by PostgreSQL and MongoDB.",
-  "Mentor junior developers through code reviews and technical guidance.",
+  "Built REST APIs in Rails and Node.js backed by PostgreSQL and MongoDB.",
+  "Mentored junior developers through code reviews and technical guidance.",
 ];
 
 export const CODE = `class Campaign < ApplicationRecord
@@ -32,9 +34,9 @@ export default function Home() {
 export const link = "ul pb-1 hover:text-acc";
 
 export const PROJECTS: Project[] = [
-  { s: "recruiting", n: "Recruiting & Outreach Platform", t: "Full-stack, Rails, PostgreSQL", d: "Campaigns, shortlists, settings, admin role-based permissions and CSV export, built from database to interface.", h: 215 },
-  { s: "media", n: "Media Agency Web App", t: "Front end, Next.js", d: "Authentication, landing page and profile creation.", h: 225 },
-  { s: "email", n: "Email Workflow Platform", t: "Full-stack, Rails", d: "Full-stack feature work in Ruby on Rails.", h: 195 },
+  { s: "recruiting", n: "Recruiting & Outreach Platform", t: "Full-stack, Rails, PostgreSQL", d: "Campaigns, shortlists, settings, admin role-based permissions and CSV export, built from database to interface.", h: 215, href: "https://topline.com/home" },
+  { s: "media", n: "Media Agency Web App", t: "Front end, Next.js", d: "Authentication, landing page and profile creation.", h: 225, href: "https://infin8.media/" },
+  { s: "email", n: "Email Workflow Platform", t: "Full-stack, Rails", d: "Full-stack feature work in Ruby on Rails.", h: 195, href: "https://mailfold.com/" },
   { s: "learnexus", n: "Learnexus", t: "Freelance, React, Redux Toolkit", d: "E-learning platform. I led the front end and coordinated tasks across mobile and desktop.", h: 205 },
   { s: "valuecare", n: "Value Care Medical", t: "React, Ant Design, Tailwind", d: "Health-monitoring dashboard for blood pressure and heart rate.", h: 185 },
   { s: "wpguppy", n: "WP Guppy", t: "WordPress plugin, PHP, SCSS", d: "Real-time messaging plugin, as a senior contributor.", h: 235 },
