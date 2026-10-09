@@ -10,7 +10,7 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?logo=tailwindcss&logoColor=white)
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-11-0055FF?logo=framer&logoColor=white)
 
-[Live demo](https://your-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/hamza-shoukat-2a676b238/) · [GitHub](https://github.com/HamzaShoukat877)
+[Live demo](https://hamza-shoukat.vercel.app) · [LinkedIn](https://www.linkedin.com/in/hamza-shoukat-2a676b238/) · [GitHub](https://github.com/HamzaShoukat877)
 
 </div>
 
@@ -205,7 +205,7 @@ Netlify and Cloudflare Pages also work. Add a custom domain from your hosting da
 
 ## About the projects
 
-Project cards use generic titles and illustrations instead of client screenshots. Cards for products that are live online link to the live site.
+Client project names, logos and screenshots are intentionally withheld. Project cards use generic names and illustrations, and describe the work in general terms.
 
 ## License
 
