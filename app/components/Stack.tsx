@@ -14,7 +14,6 @@ export function Stack() {
                 <div className="mt-4 flex flex-wrap gap-2">{items.map((t) => <motion.span whileHover={{ y: -3, scale: 1.05 }} key={t} className="rounded-full border border-fg/15 px-4 py-1.5 text-sm">{t}</motion.span>)}</div></Spot></Reveal>
             ))}
           </div>
-          <p className="mt-6 text-fg/60">Currently learning NestJS.</p>
         </section>
   );
 }

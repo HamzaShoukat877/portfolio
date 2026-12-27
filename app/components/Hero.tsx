@@ -27,7 +27,7 @@ export function Hero({ ready }: { ready: boolean }) {
               ))}
             </h1>
             <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1, duration: 0.8 }} className="mt-6 max-w-[52ch] text-lg leading-relaxed text-fg/70">
-              I'm Hamza, a full-stack engineer. I build Rails and Next.js products from the database to the last animation frame. Available with a one-month notice period.
+              I'm Hamza, a full-stack engineer. I build web apps with React, Next.js, Node.js and Rails, from the database to the interface. Available immediately.
             </motion.p>
             <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.2 }} className="mt-8 flex flex-wrap items-center gap-6">
               <Magnet href="#projects">See my work</Magnet>
